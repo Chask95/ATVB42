@@ -1,0 +1,4 @@
+UI_EN = {
+    UI_ATV4x4_Name = "4x4 Utility ATV",
+    UI_ATV4x4_Desc = "Compact 4x4 off-road utility quad with front and rear steel racks.",
+}

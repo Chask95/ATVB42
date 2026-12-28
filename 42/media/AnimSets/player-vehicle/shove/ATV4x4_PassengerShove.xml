@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animNode>
+	<m_Name>ATV4x4_PassengerShove</m_Name>
+	<m_AnimName>Bob_SatChair</m_AnimName>
+	<m_Priority>10</m_Priority>
+	<m_Looped>false</m_Looped>
+	<m_BlendTime>0.15</m_BlendTime>
+	<m_EarlyTransitionOut>true</m_EarlyTransitionOut>
+	<m_SpeedScale>1.20</m_SpeedScale>
+	<m_Conditions x_name="91f0a111-12b4-4c55-8a20-3d7e9f2a1b20">
+		<m_Name>ATV4x4Passenger</m_Name>
+		<m_Type>BOOL</m_Type>
+		<m_BoolValue>true</m_BoolValue>
+	</m_Conditions>
+	<m_Events x_name="91f0a111-12b4-4c55-8a21-3d7e9f2a1b21">
+		<m_EventName>ShoveAnim</m_EventName>
+		<m_Time>Start</m_Time>
+		<m_ParameterValue>TRUE</m_ParameterValue>
+	</m_Events>
+	<m_Events x_name="91f0a111-12b4-4c55-8a22-3d7e9f2a1b22">
+		<m_EventName>ShoveAnim</m_EventName>
+		<m_Time>End</m_Time>
+		<m_ParameterValue>FALSE</m_ParameterValue>
+	</m_Events>
+</animNode>

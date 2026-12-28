@@ -1,0 +1,4 @@
+ItemName_EN = {
+    ItemName_Base.ATVTire1 = "Knobby ATV Tire",
+    ItemName_Base.ATVSuspension1 = "Long-Travel ATV Suspension",
+}

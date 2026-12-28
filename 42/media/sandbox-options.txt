@@ -1,0 +1,17 @@
+VERSION = 1,
+
+option ATV4x4.ForestTreeVisibility
+{
+    type = boolean,
+    default = true,
+    page = ATV4x4,
+    translation = ATV4x4_ForestTreeVisibility,
+}
+
+option ATV4x4.GuaranteedCabinSpawns
+{
+    type = boolean,
+    default = true,
+    page = ATV4x4,
+    translation = ATV4x4_GuaranteedCabinSpawns,
+}

@@ -1,0 +1,7 @@
+IG_UI_EN = {
+    IGUI_VehicleNameATV4x4 = "4x4 Utility ATV",
+    IGUI_VehiclePartFrontRack = "Front Utility Rack",
+    IGUI_VehiclePartRearRack = "Rear Utility Rack",
+    IGUI_VehiclePartSeatFrontLeft = "Rider Seat",
+    IGUI_VehiclePartSeatRearLeft = "Rear Rack Seat",
+}

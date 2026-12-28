@@ -1,0 +1,7 @@
+Sandbox_EN = {
+    Sandbox_ATV4x4 = "4x4 Utility ATV",
+    Sandbox_ATV4x4_ForestTreeVisibility = "Forest Tree Visibility",
+    Sandbox_ATV4x4_ForestTreeVisibility_tooltip = "Fades nearby tree canopies and outlines solid tree trunks while driving the ATV so woods trails are easier to navigate.",
+    Sandbox_ATV4x4_GuaranteedCabinSpawns = "Guaranteed Cabin Spawns",
+    Sandbox_ATV4x4_GuaranteedCabinSpawns_tooltip = "Guarantees one ATV spawn near each remote wooded cabin and forest camp on the Knox Country map.",
+}

@@ -1,0 +1,38 @@
+module Base
+{
+    item ATVTire1
+    {
+        DisplayCategory = VehicleMaintenance,
+        Weight = 8.0,
+        ItemType = base:normal,
+        Icon = CarTire,
+        VehicleType = 1,
+        MaxCapacity = 28,
+        ChanceToSpawnDamaged = 35,
+        ConditionMax = 100,
+        ConditionLowerStandard = 0.03,
+        ConditionLowerOffroad = 0.08,
+        wheelFriction = 2.25,
+        MechanicsItem = true,
+        WorldStaticModel = Wheel,
+        Tags = base:isfirefuel;base:hasmetal;base:wholetire,
+        FireFuelRatio = 0.25,
+    }
+
+    item ATVSuspension1
+    {
+        DisplayCategory = VehicleMaintenance,
+        Weight = 2.0,
+        ItemType = base:normal,
+        Icon = CarSuspension,
+        VehicleType = 1,
+        ChanceToSpawnDamaged = 20,
+        suspensionDamping = 2.35,
+        suspensionCompression = 2.15,
+        ConditionMax = 100,
+        ConditionLowerStandard = 0.02,
+        ConditionLowerOffroad = 0.07,
+        MechanicsItem = true,
+        WorldStaticModel = Suspension,
+    }
+}
